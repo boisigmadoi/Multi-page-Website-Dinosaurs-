@@ -1,1 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prehistoric World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+  <!-- ===== TOP BAR ===== -->
+  <nav class="topbar" aria-label="Main menu">
+    <ul>
+      <!-- Each symbol = an icon (cut from a picture by CSS) + a label.
+           "pos1/pos2/pos3" = left, middle, or right circle in the picture. -->
+
+      <li class="tab tab-home active">
+        <a href="index.html">Home</a>
+        <div class="symbols" aria-hidden="true">
+          <div class="sym"><span class="icon home pos1"></span><p class="label pos1">Extinction</p></div>
+          <div class="sym"><span class="icon home pos2"></span><p class="label pos2">Dinosaurs</p></div>
+          <div class="sym"><span class="icon home pos3"></span><p class="label pos3">Volcanoes</p></div>
+        </div>
+      </li>
+
+      <li class="tab tab-triadex">
+        <a href="triadex.html">Triadex &amp; Paleo</a>
+        <div class="symbols" aria-hidden="true">
+          <div class="sym"><span class="icon triadex1 pos1"></span><p class="label pos1">Land</p></div>
+          <div class="sym"><span class="icon triadex1 pos2"></span><p class="label pos2">Aquatic</p></div>
+          <div class="sym"><span class="icon triadex1 pos3"></span><p class="label pos3">Air</p></div>
+          <div class="sym"><span class="icon triadex2 pos1"></span><p class="label pos1">Jurassic</p></div>
+          <div class="sym"><span class="icon triadex2 pos2"></span><p class="label pos2">Aquatic</p></div>
+          <div class="sym"><span class="icon triadex2 pos3"></span><p class="label pos3">Cenozoic</p></div>
+        </div>
+      </li>
+
+      <li class="tab tab-trophic">
+        <a href="trophic.html">Trophic</a>
+        <div class="symbols" aria-hidden="true">
+          <div class="sym"><span class="icon trophic pos1"></span><p class="label pos1">Carnivore</p></div>
+          <div class="sym"><span class="icon trophic pos2"></span><p class="label pos2">Omnivore</p></div>
+          <div class="sym"><span class="icon trophic pos3"></span><p class="label pos3">Herbivore</p></div>
+        </div>
+      </li>
+
+      <li class="tab tab-fossilry">
+        <a href="fossilry.html">Fossilry</a>
+        <div class="symbols" aria-hidden="true">
+          <div class="sym"><span class="icon fossilry pos1"></span><p class="label pos1">Fossils</p></div>
+          <div class="sym"><span class="icon fossilry pos2"></span><p class="label pos2">Amber</p></div>
+          <div class="sym"><span class="icon fossilry pos3"></span><p class="label pos3">Paleontology</p></div>
+        </div>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- ===== PAGE CONTENT ===== -->
+  <main>
+    <header class="hero">
+      <h1>Welcome to the Prehistoric World</h1>
+      <p>Facts most people never find out about the creatures that lived millions of years ago.</p>
+    </header>
+
+    <figure class="page-img">
+      <img src="images/home-jurassic-mural.jpg" alt="Painting of two crested meat-eating dinosaurs walking across sand dunes in an early Jurassic desert">
+      <figcaption>Two dilophosaurid dinosaurs crossing an early Jurassic desert.</figcaption>
+    </figure>
+
+    <section class="block">
+      <h2>What Are Dinosaurs?</h2>
+      <p><b>Dinosaurs</b> are a group of reptiles that first showed up about <b>235 million years ago</b>. For more than 150 million years they were the main animals living on land, and they came in all kinds of shapes and sizes, from giant long-necked plant-eaters to fast, sharp-toothed hunters.</p>
+      <p>Not every prehistoric reptile was a dinosaur, though. The flying <b>pterosaurs</b> and the big swimming reptiles like <b>ichthyosaurs</b> and <b>plesiosaurs</b> lived at the same time, but they belong to different groups.</p>
+      <p>Scientists sort dinosaurs into two big groups by the shape of their hip bones: <b>"lizard-hipped"</b> and <b>"bird-hipped."</b> About <b>66 million years ago</b>, most dinosaurs died out. But one group survived: <b>birds</b>. That means the birds outside your window are actually living dinosaurs.</p>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <h2 class="sub triadex">Triadex &amp; Paleo</h2>
+        <p>Where prehistoric creatures lived, on land, in the sea and in the air, and how life changed from the Jurassic, when dinosaurs ruled, to the Cenozoic, the "Age of Mammals."</p>
+        <a class="more" href="triadex.html">Read about Triadex &amp; Paleo &rarr;</a>
+      </article>
+
+      <article class="card">
+        <h2 class="sub trophic">Trophic</h2>
+        <p>Who ate what. The prehistoric food chain, the differences between carnivores, omnivores and herbivores, and how scientists figure out what dinosaurs ate.</p>
+        <a class="more" href="trophic.html">Read about Trophic &rarr;</a>
+      </article>
+
+      <article class="card">
+        <h2 class="sub fossilry">Fossilry</h2>
+        <p>How we know any of this. How fossils and amber preserve ancient life, and the story of how one student's discovery uncovered a giant flying reptile.</p>
+        <a class="more" href="fossilry.html">Read about Fossilry &rarr;</a>
+      </article>
+    </section>
+
+    <section class="block sources">
+      <h2>Sources</h2>
+      <ul>
+        <li>Tweet, Justin. "Major Groups of Dinosaurs." U.S. National Park Service, updated July 8, 2022. <a href="https://www.nps.gov/subjects/fossils/major-groups-of-dinosaurs.htm">nps.gov/subjects/fossils/major-groups-of-dinosaurs.htm</a></li>
+        <li>"Cenozoic Era." U.S. National Park Service. <a href="https://www.nps.gov/articles/000/cenozoic-era.htm">nps.gov/articles/000/cenozoic-era.htm</a></li>
+      </ul>
+      <h3>Images</h3>
+      <ul>
+        <li>Painting of dilophosaurid dinosaurs by paleoartist Brian Engh. U.S. National Park Service. <a href="https://www.nps.gov/subjects/fossils/jurassic-dinosaurs.htm">nps.gov/subjects/fossils/jurassic-dinosaurs.htm</a></li>
+      </ul>
+    </section>
+  </main>
+
+</body>
+</html>
